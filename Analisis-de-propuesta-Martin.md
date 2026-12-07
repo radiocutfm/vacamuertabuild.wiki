@@ -1,25 +1,25 @@
 # Análisis de propuesta / Martín
 
-## Prompt de Martín
+## Prompt 
 
-quiero que hagamos un roasting de la propuesta [propuesta.md](https://github.com/radiocutfm/vacamuertabuild/wiki/Propuesta-de-Mile) para el hackaton de vacamuertabuild.com . Hay un chat detallado en `chat_milena.md`
+quiero que hagamos "roasting" de la propuesta [propuesta](https://github.com/radiocutfm/vacamuertabuild/wiki/Propuesta-de-Mile) para el hackaton de vacamuertabuild.com . Hay un chat detallado en `chat_milena.md`
 
-la propuesta se centra en HSE (HSE (Health, Safety, and Environment, o Salud, Seguridad y Medio Ambiente)) basado en el analisis
-https://ialab.eneneuquen.com.ar/publicaciones/seguridad-higiene/ia-aplicada-en-hse-del-registro-reactivo-a-la-seguridad-predictiva.html
+la propuesta se centra en HSE (Health, Safety, and Environment, o Salud, Seguridad y Medio Ambiente)) basado en el [análisis de ialab](
+https://ialab.eneneuquen.com.ar/publicaciones/seguridad-higiene/ia-aplicada-en-hse-del-registro-reactivo-a-la-seguridad-predictiva.html)
 
-tengo dudas sobre la viabilidad tecnica para un hackaton de 5 horas (aun usando agentes de frontera). somos 2 programadores seniors y un ingeniero de oil/gas.
+Tengo dudas sobre la viabilidad técnica para un hackaton de 5 horas (aun usando agentes de frontera en paralelo). Somos 2 programadores seniors, un técnico en seguridad y un ingeniero electrónico que trabaja en otra área de oil/gas.
 
-entiendo que desde el punto de vista de negocio es más tentador vender un sistema IA que un un sistema MCP .
-la propuesta habla de tener datos sinteticos pero no tenemos know how de la estructura de esos datos y como hacerlos verosimiles.
+Entiendo que desde el punto de vista de negocio es más tentador proponer un "sistema agéntico IA a medida" que las interfaces MCP para enriquecer agentes comerciales. 
 
-para los fines del hackaton nosotros queremos generar impacto, que haya un "wow moment" . la propuesta plantea que eso es que una sesion de una empresa B aprovecha conocimiento de la empresa A. Eso es viable en terminos de competencia real? Las empresas aceptan compartir su informacion? O como se termina hasta qué punto es informacion general y compartible? Siento que puede ser un punto vulnerable o complejo .
+La propuesta habla de tener datos sintéticos pero no tenemos *know how* de la estructura de esos datos y como hacerlos verosimiles.
 
-Por otro lado un momento "visual" más sencillo podria ser obtener planos GIS o modelos 3d (rotables, zoomeables) de la pieza que se va a cambiar.
+Para los fines del hackaton creo que queremos generar impacto, mostrar habilidades técnicas, que haya un "wow moment". La propuesta plantea que un esa momento es una sesion de una empresa B aprovechando conocimiento generado por la empresa A. ¿Es viable en terminos de competencia real? ¿Las empresas aceptan compartir su informacion o les genera problemas de compliance? ¿Como se termina hasta qué punto es informacion general y compartible? Siento que puede ser un punto vulnerable o complejo.
 
-Se dice que la app funciona "sin conexion" pero como seria la UX en ese caso? se comparten carpetas con documentacion previamente descargada? si yo necesito reportar "algo" (ie completar datos de un form) la intefaz "offline" será sobre un widget en la UI del chat (misma experiencia) u otra? hay validacion de los campos?
+Por otro lado un momento "visual" podria generar repercusión. Por ejemplo en la UI generativa se podrian obtener planos GIS de la ubicación o modelos 3d (rotables, zoomeables) de la pieza que se va a cambiar.
 
-sobre la implementacion
-hay ya desarrollo hecho de integracion como cliente ACP en fierro (ver `~/lambda/fierro`) con ui generativa que podriamos reutilizar. pero no tengo idea como funciona.
+Se dice que la app funciona "sin conexion" pero ¿como seria la UX en ese caso? se comparten carpetas con documentacion previamente descargada? si yo necesito reportar "algo" (ie completar datos de un form) la intefaz "offline" será sobre un widget en la UI del chat (misma experiencia) u otra? hay validacion de los campos?
+
+Sobre la implementacion: hay ya desarrollo hecho de integracion como cliente ACP en fierro (ver `~/lambda/fierro`) con ui generativa que podriamos reutilizar. pero no tengo idea como funciona.
 
 tenemos que hacer una planificacion tecnica, para que podamos trabajar con multiples agentes.
 
